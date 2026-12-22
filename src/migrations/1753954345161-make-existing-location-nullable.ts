@@ -1,8 +1,6 @@
 import { MigrationInterface, QueryRunner } from 'typeorm';
 
-export class MakeExistingLocationNullable1753954345161
-  implements MigrationInterface
-{
+export class MakeExistingLocationNullable1753954345161 implements MigrationInterface {
   name = 'MakeExistingLocationNullable1753954345161';
 
   public async up(queryRunner: QueryRunner): Promise<void> {

@@ -1,5 +1,5 @@
 # Base image
-FROM node:18
+FROM node:24
 
 # Create app directory
 WORKDIR /app

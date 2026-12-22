@@ -3,9 +3,7 @@ import { Signalement } from '../modules/signalement/signalement.entity';
 import { MigrationInterface, QueryRunner } from 'typeorm';
 import { NumeroChangesRequestedDTO } from '../modules/signalement/dto/changes-requested.dto';
 
-export class FixNumeroStringInChangesRequested1753283848477
-  implements MigrationInterface
-{
+export class FixNumeroStringInChangesRequested1753283848477 implements MigrationInterface {
   name = 'FixNumeroStringInChangesRequested1753283848477';
 
   public async up(queryRunner: QueryRunner): Promise<void> {
