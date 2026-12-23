@@ -2,9 +2,7 @@ import { Signalement } from '../modules/signalement/signalement.entity';
 import { getSignalementPosition } from '../modules/signalement/signalement.utils';
 import { MigrationInterface, QueryRunner } from 'typeorm';
 
-export class PostGisAddSignalementPoint1741898533813
-  implements MigrationInterface
-{
+export class PostGisAddSignalementPoint1741898533813 implements MigrationInterface {
   name = 'PostGisAddSignalementPoint1741898533813';
 
   public async up(queryRunner: QueryRunner): Promise<void> {

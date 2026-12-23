@@ -104,7 +104,7 @@ describe('ProConnect module', () => {
   });
 
   afterEach(async () => {
-    await sourceRepository.delete({});
+    await sourceRepository.deleteAll();
   });
 
   describe('GET /proconnect/login', () => {

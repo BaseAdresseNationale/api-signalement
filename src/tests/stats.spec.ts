@@ -195,10 +195,10 @@ describe('Stats module', () => {
   });
 
   afterEach(async () => {
-    await signalementRepository.delete({});
-    await alertRepository.delete({});
-    await sourceRepository.delete({});
-    await clientRepository.delete({});
+    await signalementRepository.deleteAll();
+    await alertRepository.deleteAll();
+    await sourceRepository.deleteAll();
+    await clientRepository.deleteAll();
   });
 
   describe('GET /stats', () => {

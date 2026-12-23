@@ -33,6 +33,10 @@ export class PartenairePerimeterGuard implements CanActivate {
     }
 
     const reportId = req.params.idSignalement ?? req.params.idAlert;
+    if (typeof reportId !== 'string') {
+      throw new ForbiddenException('Report not found');
+    }
+
     const codeCommune = await this.reportService.findCodeCommune(reportId);
     if (!codeCommune) {
       throw new ForbiddenException('Report not found');

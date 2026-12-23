@@ -176,10 +176,10 @@ describe('Alert module', () => {
   });
 
   afterEach(async () => {
-    await alertRepository.delete({});
-    await sourceRepository.delete({});
-    await clientRepository.delete({});
-    await settingRepository.delete({});
+    await alertRepository.deleteAll();
+    await sourceRepository.deleteAll();
+    await clientRepository.deleteAll();
+    await settingRepository.deleteAll();
     mockMailerService.sendMail.mockClear();
     mockBalAdminService.getPartenairePerimeters.mockReset();
   });

@@ -8,7 +8,7 @@ A venir
 
 ## Pré-requis
 
-- [Node.js](https://nodejs.org) 18+
+- [Node.js](https://nodejs.org) 24
 - [yarn](https://www.yarnpkg.com)
 - [PostgreSQL](https://www.postgresql.org/) 12+
 

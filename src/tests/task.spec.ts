@@ -149,9 +149,9 @@ describe('Task module', () => {
   });
 
   afterEach(async () => {
-    await alertRepository.delete({});
-    await signalementRepository.delete({});
-    await sourceRepository.delete({});
+    await alertRepository.deleteAll();
+    await signalementRepository.deleteAll();
+    await sourceRepository.deleteAll();
   });
 
   describe('Task weeklyPendingSignalementsReport', () => {
